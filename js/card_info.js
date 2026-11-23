@@ -3081,6 +3081,295 @@ var cardData = [
 		"《自》 《有効》 エリア 《誘発》 《アタック成功》 《効果》 あなたのデッキの上から4枚トラッシュに置く。 《シェリー》 を3枚以上置いた場合、手札かキープにある、あなたの「スタンピードブリンガー シェリー」を1枚選び、このカードがあるエリアに 《リブート》 で登場させてよい。<br><br>《自》 《有効》 《EXP》 《誘発》 このカードがエリアから「スタンピードブリンガー シェリー」の 《EXP》 になる。 《効果》 あなたのキープを1枚選び、エネルギーに置く。あなたのエネルギーを1枚選び、キープに置く。", //JP_TEXT
 		""	//TW_TEXT
 		],[
+		"VB02-064", //ID
+		"img/cardimg/VB02-064.png", //SRC
+		"アクロバットストリンガー", //NAME
+		"UC", //RARE
+		"ミッションカード", //TYPE
+		"", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"E", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-065", //ID
+		"img/cardimg/VB02-065.png", //SRC
+		"リベレイトサイス シェリー", //NAME
+		"C", //RARE
+		"キャラカード", //TYPE
+		"0", //COST
+		"0", //COSTDOWN
+		"500", //POWER
+		"F", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"1", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-066", //ID
+		"img/cardimg/VB02-066.png", //SRC
+		"フォビドゥンソウル", //NAME
+		"R", //RARE
+		"イベントカード", //TYPE
+		"2", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"F", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"", //BAN
+		"1", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-067", //ID
+		"img/cardimg/VB02-067.png", //SRC
+		"クロッシングサイス シェリー", //NAME
+		"C", //RARE
+		"キャラカード", //TYPE
+		"5", //COST
+		"0", //COSTDOWN
+		"7000", //POWER
+		"F", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"0", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-068", //ID
+		"img/cardimg/VB02-068.png", //SRC
+		"ライオットエンフォーサー", //NAME
+		"UC", //RARE
+		"ミッションカード", //TYPE
+		"", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"F", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-069", //ID
+		"img/cardimg/VB02-069.png", //SRC
+		"スタンピードブリンガー シェリー", //NAME
+		"SR", //RARE
+		"キャラカード", //TYPE
+		"6", //COST
+		"1", //COSTDOWN
+		"9000", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"0", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-070", //ID
+		"img/cardimg/VB02-070.png", //SRC
+		"アクセルアーツ グリムリーパー", //NAME
+		"R", //RARE
+		"イベントカード", //TYPE
+		"10", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"シェリー", //ACCOUNT
+		"", //BAN
+		"0", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-071", //ID
+		"img/cardimg/VB02-071.png", //SRC
+		"大胆策士 ハイリ・アンダーソン", //NAME
+		"UC", //RARE
+		"キャラカード", //TYPE
+		"7", //COST
+		"1", //COSTDOWN
+		"11000", //POWER
+		"C", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"0", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-072", //ID
+		"img/cardimg/VB02-072.png", //SRC
+		"奇策の担い手", //NAME
+		"UC", //RARE
+		"ミッションカード", //TYPE
+		"", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"C", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-073", //ID
+		"img/cardimg/VB02-073.png", //SRC
+		"オーラ・オブ・エリクシル", //NAME
+		"SR", //RARE
+		"イベントカード", //TYPE
+		"0", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"", //BAN
+		"1", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-074", //ID
+		"img/cardimg/VB02-074.png", //SRC
+		"バタフライエフェクト", //NAME
+		"SR", //RARE
+		"イベントカード", //TYPE
+		"0", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"", //BAN
+		"1", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-075", //ID
+		"img/cardimg/VB02-075.png", //SRC
+		"トレジャーサーチ 宝場サチ", //NAME
+		"R", //RARE
+		"キャラカード", //TYPE
+		"1", //COST
+		"0", //COSTDOWN
+		"1000", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"1", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-076", //ID
+		"img/cardimg/VB02-076.png", //SRC
+		"バトルリマインダー", //NAME
+		"R", //RARE
+		"イベントカード", //TYPE
+		"1", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"", //BAN
+		"1", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-077", //ID
+		"img/cardimg/VB02-077.png", //SRC
+		"轟炎刃 切裂ホムラ", //NAME
+		"UC", //RARE
+		"キャラカード", //TYPE
+		"2", //COST
+		"0", //COSTDOWN
+		"2000", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"0", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-078", //ID
+		"img/cardimg/VB02-078.png", //SRC
+		"ウィンドフォール", //NAME
+		"UC", //RARE
+		"イベントカード", //TYPE
+		"2", //COST
+		"", //COSTDOWN
+		"", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"", //BAN
+		"1", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-079", //ID
+		"img/cardimg/VB02-079.png", //SRC
+		"蒐穫者 メリッサ・カラミティ", //NAME
+		"SR", //RARE
+		"キャラカード", //TYPE
+		"3", //COST
+		"0", //COSTDOWN
+		"5000", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"0", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
+		"VB02-080", //ID
+		"img/cardimg/VB02-080.png", //SRC
+		"ドミネイツ ゴールド", //NAME
+		"UC", //RARE
+		"キャラカード", //TYPE
+		"4", //COST
+		"1", //COSTDOWN
+		"5000", //POWER
+		"☆", //MISSION
+		"サイバー", //FEATURE
+		"ストリーマー", //ACCOUNT
+		"0", //BAN
+		"", //SCOUT
+		"", //MAINTENANCE
+		"", //JP_TEXT
+		""	//TW_TEXT
+		],[
 		"VB03-001", //ID
 		"img/cardimg/VB03-001.png", //SRC
 		"これなんの珠？ キョウカ", //NAME
