@@ -1971,6 +1971,9 @@ function showVersion()
 	str += "Author: ZZZ\n";
 	str += "E-mail: relax100002000@hotmail.com\n";
 	str += "\n";
+	str += "20261222 v1.33\n";
+	str += "1.新增 search/ 卡片搜尋頁 (可安裝成 APP)，含底部可收合牌組列，牌組與 index.html 共用；點卡加入／長按看詳細／長按牌組內的卡換異圖；匯出顯示 Deck Code，匯入貼上 Deck Code\n";
+	str += "\n";
 	str += "20261123 v1.32\n";
 	str += "1.新增異圖切換功能(點預覽大圖／ALT+點牌組的卡)，存檔記錄異圖卡號\n";
 	str += "2.補回VB02-064~080\n";
