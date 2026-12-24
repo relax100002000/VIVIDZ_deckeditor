@@ -69,6 +69,44 @@ var FACETS = [
 	{key:'feature', label:'特徴', values: allValues('feature'), scroll:true, modal:'fm'},
 	{key:'set', label:'商品', values: SET_ORDER, scroll:true, labelOf:function(v){ return esc(v) + (PRODUCT_NAMES[v] ? ' <small>' + esc(PRODUCT_NAMES[v]) + '</small>' : ''); }}
 ];
+/* ===== 稀有度（只在搜尋頁）：沒勾＝每張卡只顯示最低版本（同原本）；勾了＝搜尋結果改列出所選稀有度的各個版本（異圖各自一格） ===== */
+function variantsOf(c){
+	var list = [{id: c[ID], src: c[SRC], rarity: c[RARE]}];
+	(ALT[c[ID]] || []).forEach(function(a){ list.push({id: a[0], src: 'img/cardimg/' + a[0] + '.png', rarity: a[1]}); });
+	return list;
+}
+var RARITY_ORDER = ["D", "C", "UC", "R", "SR", "SSR", "SEC", "SIGN", "PR", "☆"];
+CARDS.forEach(function(x){
+	x.vars = variantsOf(x.c).filter(function(r){ return r; });
+	if(x.vars.length) x.vars[0].base = true;
+	x.v.rarity = [];
+	x.vars.forEach(function(r){ if(r.rarity && x.v.rarity.indexOf(r.rarity) == -1) x.v.rarity.push(r.rarity); });
+});
+(function(){
+	var f = {key:'rarity', label:'稀有度', values: ordered(RARITY_ORDER, allValues('rarity')), scroll: allValues('rarity').length > 12};
+	var at = FACETS.map(function(f){ return f.key; }).indexOf("set");
+	if(at >= 0) FACETS.splice(at, 0, f); else FACETS.push(f);
+})();
+function variantRow(c, r){
+	var row = c.slice();
+	if(r.id) row[ID] = r.id;   // 有獨立卡號的異圖用自己的卡號；沒有的維持原卡號、只換卡圖
+	if(r.src != null) row[SRC] = r.src;
+	if(typeof RARE !== 'undefined') row[RARE] = r.rarity;
+	row.baseId = c[ID];
+	return row;
+}
+function expandRarity(out){
+	var sel = state.sel.rarity;
+	if(!sel || !sel.length) return out;
+	var res = [];
+	out.forEach(function(x){
+		x.vars.forEach(function(r){
+			if(sel.indexOf(r.rarity) == -1) return;
+			res.push(r.base ? x : Object.assign({}, x, {c: variantRow(x.c, r), variant: true}));
+		});
+	});
+	return res;
+}
 var MODE_HINT = {any:'任一：具有任一個所選項目即可。', all:'全部：所選項目都要有，可以多出其他項目。', exact:'完全一致：剛好就是所選項目，不能多也不能少。'};
 function facet(key){ return FACETS.filter(function(f){ return f.key == key; })[0]; }
 function visible(f){ return !f.show || f.show(); }
@@ -226,7 +264,7 @@ function compute(){
 			return r ? r * d : a.idx - b.idx;
 		});
 	}
-	return out;
+	return expandRarity(out);
 }
 
 /* ===== 畫面 ===== */
@@ -295,7 +333,7 @@ function run(keepScroll){
 	shown = 0;
 	el('grid').innerHTML = results.length ? '' : '<div class="empty">沒有符合條件的卡片</div>';
 	renderMore();
-	el('count').textContent = results.length + ' / ' + CARDS.length + ' 張（不含異圖）';
+	el('count').textContent = results.length + ' / ' + CARDS.length + ' 張' + (state.sel.rarity && state.sel.rarity.length ? '（所選稀有度的各版本）' : '（不含異圖）');
 	el('count2').textContent = results.length;
 	el('sort').value = state.sort; el('dir').textContent = state.dir > 0 ? '↑' : '↓';
 	renderActive();
